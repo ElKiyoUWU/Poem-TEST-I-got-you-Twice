@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    background-color: black;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.spacer{/**/
+    height: 140vh;
+}
+
+.poem-section{
+    min-height: 140vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem;
+}
+
+.poem-wrapper{
+    width: min(900px, 100%);
+}
+
+.poem-title{
+    margin: 0 0 3rem;
+    font-size: clamp(2rem, 4vw, 3.5rem); /*El tamaño minimo, espacio de desborde, tamaño maximo*/
+    font-weight: normal;
+    line-height: 1.1;
+}
+
+.poem-line{
+    position: relative;
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+}
+
+.poem-text{
+    display: block;
+    font-size: clamp(1.1rem, 2vw, 1.8rem);
+    line-height: 1.6;
+    letter-spacing: 0.01em; /*em referencia al contenedor padre, no body, no navegador, no html*/   
+}
+
+.poem-mask{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+    transform: translateX(0%);
+    will-change: transform;/*Optimiza el css*/
+    
+}
